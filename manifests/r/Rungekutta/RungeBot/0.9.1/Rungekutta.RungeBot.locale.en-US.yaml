@@ -1,0 +1,43 @@
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rungekutta.RungeBot
+PackageVersion: 0.9.1
+PackageLocale: en-US
+Publisher: Rungekutta
+PublisherUrl: https://rungebot.app/
+PublisherSupportUrl: https://rungebot.app/#faq
+PrivacyUrl: https://rungebot.app/privacy/
+Author: Rungekutta
+PackageName: RungeBot
+PackageUrl: https://rungebot.app/
+License: PolyForm Noncommercial 1.0.0
+LicenseUrl: https://polyformproject.org/licenses/noncommercial/1.0.0
+Copyright: Copyright © 2026 Rungekutta
+CopyrightUrl: https://polyformproject.org/licenses/noncommercial/1.0.0
+ShortDescription: 'Free Twitch chat bot: commands, timers, giveaways, OBS alerts with text to speech, and your own AI.'
+Description: RungeBot is a free Twitch chat bot that runs on your own computer. Create commands, timers, lists, and giveaways from a web panel, react to follows, subs, raids, and channel point redemptions, and show OBS alerts with images, video, and text to speech. Connect your own AI to answer in chat. Everything is stored locally, and the bot can use your channel's name or any linked account.
+Moniker: rungebot
+Tags:
+- chatbot
+- obs
+- streaming
+- twitch
+- twitch-bot
+ReleaseNotes: |-
+  Download, guide, and help: RungeBot website
+  English
+  New
+  - Your own message in Discord: write it for the stream summary and for giveaway winners, and save it with its button. Leave it empty to post only the picture.
+  - Save stays in view: in commands, events, reactions, and timers, the Save button is always at hand.
+  - Home ideas: commands now have their own color.
+  - Confirm before deleting: the question now opens in the center of the screen, easier to read.
+  Español
+  Novedades
+  - Tu propio mensaje en Discord: escribilo para el resumen del stream y para los ganadores de sorteos, y guardalo con su botón. Si lo dejás vacío, va solo la imagen.
+  - Guardar siempre a la vista: en comandos, eventos, reacciones y timers, el botón Guardar queda siempre a mano.
+  - Ideas del inicio: los comandos ahora tienen su propio color.
+  - Confirmar antes de borrar: el aviso ahora se abre en el centro de la pantalla, más cómodo de leer.
+ReleaseNotesUrl: https://github.com/nicolas-meilan/RungeBot/releases/tag/v0.9.1
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
