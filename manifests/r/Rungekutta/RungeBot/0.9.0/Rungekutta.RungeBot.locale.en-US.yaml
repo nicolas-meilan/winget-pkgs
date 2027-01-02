@@ -1,0 +1,43 @@
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Rungekutta.RungeBot
+PackageVersion: 0.9.0
+PackageLocale: en-US
+Publisher: Rungekutta
+PublisherUrl: https://rungebot.app/
+PublisherSupportUrl: https://rungebot.app/#faq
+PrivacyUrl: https://rungebot.app/privacy/
+Author: Rungekutta
+PackageName: RungeBot
+PackageUrl: https://rungebot.app/
+License: PolyForm Noncommercial 1.0.0
+LicenseUrl: https://polyformproject.org/licenses/noncommercial/1.0.0
+Copyright: Copyright © 2026 Rungekutta
+CopyrightUrl: https://polyformproject.org/licenses/noncommercial/1.0.0
+ShortDescription: 'Free Twitch chat bot: commands, timers, giveaways, OBS alerts with text to speech, and your own AI.'
+Description: RungeBot is a free Twitch chat bot that runs on your own computer. Create commands, timers, lists, and giveaways from a web panel, react to follows, subs, raids, and channel point redemptions, and show OBS alerts with images, video, and text to speech. Connect your own AI to answer in chat. Everything is stored locally, and the bot can use your channel's name or any linked account.
+Moniker: rungebot
+Tags:
+- chatbot
+- obs
+- streaming
+- twitch
+- twitch-bot
+ReleaseNotes: |-
+  Download, guide, and help: RungeBot website
+  English
+  New
+  - Wait on events and channel point rewards: set how many seconds pass before one runs again. On the start of your stream it counts from the moment it drops, so a cut does not announce it twice.
+  - Deleted Discord webhooks: a warning shows which channel, command, or event stopped posting. Connect the channel again with the same name and everything keeps working.
+  Fixed
+  - The Discord warning stays next to the name in the lists.
+  Español
+  Novedades
+  - Espera en eventos y recompensas: elegí cuántos segundos pasan antes de que vuelva a correr. En el inicio del stream cuenta desde que se corta, así un corte no lo anuncia dos veces.
+  - Webhooks de Discord borrados: una advertencia te muestra qué canal, comando o evento dejó de publicar. Conectá de nuevo el canal con el mismo nombre y todo sigue andando.
+  Arreglos
+  - La advertencia de Discord queda al lado del nombre en las listas.
+ReleaseNotesUrl: https://github.com/nicolas-meilan/RungeBot/releases/tag/v0.9.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,26 @@
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Rungekutta.RungeBot
+PackageVersion: 0.9.0
+InstallerLocale: en-US
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+ProductCode: ce0b8aa4-48f2-5b5f-8a3c-f40c4a567e8e
+ReleaseDate: 2027-01-02
+AppsAndFeaturesEntries:
+- DisplayName: RungeBot 0.9.0
+  Publisher: nicolas-meilan
+  DisplayVersion: 0.9.0
+  ProductCode: ce0b8aa4-48f2-5b5f-8a3c-f40c4a567e8e
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/nicolas-meilan/RungeBot/releases/download/v0.9.0/RungeBot-Setup-0.9.0.exe
+  InstallerSha256: EF7983F25CC722532E14DA02E0EEEE6649897B7987232C2AD105B4E72177A050
+ManifestType: installer
+ManifestVersion: 1.28.0
